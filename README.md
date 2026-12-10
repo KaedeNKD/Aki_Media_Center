@@ -41,6 +41,10 @@
 2. Extract the archive to any folder (portable, no installer required).
 3. Run `AKI Media Center.exe`.
 
+## Research & Publications
+
+The core 106/212-bit error-free algebraic DSP architectures and real-time nonlinear time-frequency control frameworks underlying AKI Media Center are documented in two technical manuscripts currently under peer review. Formal citations and DOI links will be added upon publication.
+
 ## Legal & Copyright
 
 **Copyright © 2026 KaedeNKD. All rights reserved.**
