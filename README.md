@@ -47,6 +47,8 @@ The core 106/212-bit error-free algebraic DSP architectures and real-time nonlin
 
 ## Legal & Copyright
 
+**Disclaimer**: AKI Cloud provides real-time signaling and synchronization only and does not host, store, or distribute any media files. Users are solely responsible for ensuring they hold the necessary rights to any local audio streamed during sessions.
+
 **Copyright © 2026 KaedeNKD. All rights reserved.**
 
 AKI Media Center (incorporating its predecessor, Kaede Player), including all compiled binaries, DSP architectures, and assets, is proprietary software protected under the **Berne Convention** and international copyright laws. Unauthorized reverse engineering, decompilation, modification, mirroring, or commercial redistribution is strictly prohibited without explicit written permission.
