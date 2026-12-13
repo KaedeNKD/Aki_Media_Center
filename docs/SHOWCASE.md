@@ -4,9 +4,11 @@
 
 # AKI Media Center — Visual Showcase
 
-**實機畫面分類畫廊 · Interface & Component Gallery**
+**實機畫面分類畫廊 · Interface & Component Gallery**  
+*All views below are showcased in Dark Mode (Adaptive Light Mode is also supported).*  
+*以下實機畫面皆以暗色模式展示（軟體同時支援自適應淺色模式）。*
 
-[Dark Mode · 深色視圖](#dark-mode--sidebar-views) · [Light Mode · 淺色視圖](#light-mode--sidebar-views) · [Expanded Stage (EXP)](#expanded-stage-exp) · [Playback Console & Trays](#playback-console--trays)
+[Sidebar Views · 側欄視圖](#sidebar-views--dark-mode) · [Expanded Stage (EXP)](#expanded-stage-exp) · [Playback Console & Trays](#playback-console--trays)
 
 [← Back to README](../README.md) · [Official Portal](https://aki.kaedemeta.com)
 
@@ -14,77 +16,37 @@
 
 ---
 
-## Dark Mode · Sidebar Views
+## Sidebar Views · Dark Mode
 
-> 深色模式下的八大側欄核心視圖（搭配自訂桌布與光學毛玻璃渲染）。
-
-| Music Library · 音樂曲庫 | Poster Wall · 海報牆 |
-| :---: | :---: |
-| ![Dark Music Library](./assets/showcase/dark/music-library.webp) | ![Dark Poster Wall](./assets/showcase/dark/poster-wall.webp) |
-
-| Media Workspace · 媒體工作區 | Playlists · 播放清單 |
-| :---: | :---: |
-| ![Dark Media Workspace](./assets/showcase/dark/media-workspace.webp) | ![Dark Playlists](./assets/showcase/dark/playlists.webp) |
-
-| Active Queue · 播放佇列 | DSP Matrix · DSP 處理矩陣 |
-| :---: | :---: |
-| ![Dark Active Queue](./assets/showcase/dark/active-queue.webp) | ![Dark DSP Matrix](./assets/showcase/dark/dsp-matrix.webp) |
-
-| Audio Analyzer · 音訊分析儀 | AKI Cloud · 雲端一起聽 |
-| :---: | :---: |
-| ![Dark Audio Analyzer](./assets/showcase/dark/audio-analyzer.webp) | ![Dark AKI Cloud](./assets/showcase/dark/aki-cloud.webp) |
-
----
-
-## Light Mode · Sidebar Views
-
-> 淺色模式下的八大側欄核心視圖（自適應高對比墨色字階與透亮磨砂基底）。
+> 暗色模式下的核心側欄視圖（搭配自訂桌布、封面自適應色溫與 RHI 光學毛玻璃渲染）。
 
 | Music Library · 音樂曲庫 | Poster Wall · 海報牆 |
 | :---: | :---: |
-| ![Light Music Library](./assets/showcase/light/music-library.webp) | ![Light Poster Wall](./assets/showcase/light/poster-wall.webp) |
+| ![Music Library](./assets/showcase/dark/music-library.webp) | ![Poster Wall](./assets/showcase/dark/poster-wall.webp) |
 
-| Media Workspace · 媒體工作區 | Playlists · 播放清單 |
+| Playlists · 播放清單 | Active Queue · 播放佇列 |
 | :---: | :---: |
-| ![Light Media Workspace](./assets/showcase/light/media-workspace.webp) | ![Light Playlists](./assets/showcase/light/playlists.webp) |
+| ![Playlists](./assets/showcase/dark/playlists.webp) | ![Active Queue](./assets/showcase/dark/active-queue.webp) |
 
-| Active Queue · 播放佇列 | DSP Matrix · DSP 處理矩陣 |
+| DSP Matrix · DSP 處理矩陣 | Audio Analyzer · 音訊分析儀 |
 | :---: | :---: |
-| ![Light Active Queue](./assets/showcase/light/active-queue.webp) | ![Light DSP Matrix](./assets/showcase/light/dsp-matrix.webp) |
-
-| Audio Analyzer · 音訊分析儀 | AKI Cloud · 雲端一起聽 |
-| :---: | :---: |
-| ![Light Audio Analyzer](./assets/showcase/light/audio-analyzer.webp) | ![Light AKI Cloud](./assets/showcase/light/aki-cloud.webp) |
+| ![DSP Matrix](./assets/showcase/dark/dsp-matrix.webp) | ![Audio Analyzer](./assets/showcase/dark/audio-analyzer.webp) |
 
 ---
 
 ## Expanded Stage (EXP)
 
-> 獨立於側欄導航的全視口展開舞台：封面光學毛玻璃畫布、景深同步歌詞與劇院級視訊放映。
+> 獨立於側欄導航的全視口展開舞台：封面光學毛玻璃畫布、景深同步歌詞與純淨深空曜石模式。
 
-<div align="center">
-
-**Frosted Cover Glass & Synchronized Lyrics Stage**  
-![Expanded Lyrics Stage](./assets/showcase/exp/stage-lyrics.webp)
-
-</div>
-
-| Deep-Space Obsidian Stage · 深空曜石模式 | Fullscreen Cinema Mode · 全螢幕劇院模式 |
+| Frosted Cover Glass & Lyrics Stage · 光學封面歌詞舞台 | Deep-Space Obsidian Stage · 深空曜石模式 |
 | :---: | :---: |
-| ![Obsidian Stage](./assets/showcase/exp/stage-obsidian.webp) | ![Cinema Mode](./assets/showcase/exp/cinema-mode.webp) |
+| ![Expanded Lyrics Stage](./assets/showcase/exp/stage-lyrics.webp) | ![Obsidian Stage](./assets/showcase/exp/stage-obsidian.webp) |
 
 ---
 
 ## Playback Console & Trays
 
-> 全局常駐底部控制塢及其下轄懸浮互動元件：封面自適應換色、待播佇列托盤、音樂廣場分享與聲學遙測。
-
-<div align="center">
-
-**Adaptive Glass Playback Console Dock**  
-![Console Dock](./assets/showcase/console/dock-overview.webp)
-
-</div>
+> 全局常駐底部控制塢及其下轄懸浮互動元件：快捷待播佇列托盤、音樂廣場分享與聲學規格／音量彈層。
 
 | Quick Queue Tray · 快捷佇列托盤 | Share to Music Moments · 分享至音樂廣場 | SPEC & Volume / Bypass · 規格與音量彈層 |
 | :---: | :---: | :---: |
