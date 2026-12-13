@@ -22,15 +22,15 @@
 
 | Music Library · 音樂曲庫 | Poster Wall · 海報牆 |
 | :---: | :---: |
-| ![Music Library](./assets/showcase/dark/music-library.png) | ![Poster Wall](./assets/showcase/dark/poster-wall.png) |
+| ![Music Library](./assets/dark/music-library.png) | ![Poster Wall](./assets/dark/poster-wall.png) |
 
 | Playlists · 播放清單 | Active Queue · 播放佇列 |
 | :---: | :---: |
-| ![Playlists](./assets/showcase/dark/playlists.png) | ![Active Queue](./assets/showcase/dark/active-queue.png) |
+| ![Playlists](./assets/dark/playlists.png) | ![Active Queue](./assets/dark/active-queue.png) |
 
 | DSP Matrix · DSP 控制檯 | Audio Analyzer · 音訊分析儀 |
 | :---: | :---: |
-| ![DSP Matrix](./assets/showcase/dark/dsp-matrix.png) | ![Audio Analyzer](./assets/showcase/dark/audio-analyzer.png) |
+| ![DSP Matrix](./assets/dark/dsp-matrix.png) | ![Audio Analyzer](./assets/dark/audio-analyzer.png) |
 
 ---
 
@@ -40,7 +40,7 @@
 
 | Frosted Cover Glass & Lyrics Stage · 展開式封面歌詞視圖 | Deep-Space Obsidian Stage · 深色模式 |
 | :---: | :---: |
-| ![Expanded Lyrics Stage](./assets/showcase/exp/stage-lyrics.png) | ![Obsidian Stage](./assets/showcase/exp/stage-obsidian.png) |
+| ![Expanded Lyrics Stage](./assets/exp/stage-lyrics.png) | ![Obsidian Stage](./assets/exp/stage-obsidian.png) |
 
 ---
 
@@ -50,4 +50,4 @@
 
 | Quick Queue Tray · 快捷佇列托盤 | Share to Music Moments · 分享至音樂廣場 | SPEC & Volume / Bypass · 規格與音量彈層 |
 | :---: | :---: | :---: |
-| ![Queue Tray](./assets/showcase/console/tray-queue.png) | ![Moments Tray](./assets/showcase/console/tray-moments.png) | ![Spec & Volume](./assets/showcase/console/tray-spec-vol.png) |
+| ![Queue Tray](./assets/console/tray-queue.png) | ![Moments Tray](./assets/console/tray-moments.png) | ![Spec & Volume](./assets/console/tray-spec-vol.png) |
