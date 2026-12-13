@@ -18,19 +18,19 @@
 
 ## Sidebar Views · Dark Mode
 
-> 暗色模式下的核心側欄視圖（搭配自訂桌布、封面自適應色溫與 RHI 光學毛玻璃渲染）。
+> 暗色模式下的核心側欄視圖（搭配自訂桌布、封面自適應色溫與 RHI 玻璃化渲染）。
 
 | Music Library · 音樂曲庫 | Poster Wall · 海報牆 |
 | :---: | :---: |
-| ![Music Library](./assets/showcase/dark/music-library.webp) | ![Poster Wall](./assets/showcase/dark/poster-wall.webp) |
+| ![Music Library](./assets/showcase/dark/music-library.png) | ![Poster Wall](./assets/showcase/dark/poster-wall.png) |
 
 | Playlists · 播放清單 | Active Queue · 播放佇列 |
 | :---: | :---: |
-| ![Playlists](./assets/showcase/dark/playlists.webp) | ![Active Queue](./assets/showcase/dark/active-queue.webp) |
+| ![Playlists](./assets/showcase/dark/playlists.png) | ![Active Queue](./assets/showcase/dark/active-queue.png) |
 
-| DSP Matrix · DSP 處理矩陣 | Audio Analyzer · 音訊分析儀 |
+| DSP Matrix · DSP 控制檯 | Audio Analyzer · 音訊分析儀 |
 | :---: | :---: |
-| ![DSP Matrix](./assets/showcase/dark/dsp-matrix.webp) | ![Audio Analyzer](./assets/showcase/dark/audio-analyzer.webp) |
+| ![DSP Matrix](./assets/showcase/dark/dsp-matrix.png) | ![Audio Analyzer](./assets/showcase/dark/audio-analyzer.png) |
 
 ---
 
@@ -38,16 +38,16 @@
 
 > 獨立於側欄導航的全視口展開舞台：封面光學毛玻璃畫布、景深同步歌詞與純淨深空曜石模式。
 
-| Frosted Cover Glass & Lyrics Stage · 光學封面歌詞舞台 | Deep-Space Obsidian Stage · 深空曜石模式 |
+| Frosted Cover Glass & Lyrics Stage · 展開式封面歌詞視圖 | Deep-Space Obsidian Stage · 深色模式 |
 | :---: | :---: |
-| ![Expanded Lyrics Stage](./assets/showcase/exp/stage-lyrics.webp) | ![Obsidian Stage](./assets/showcase/exp/stage-obsidian.webp) |
+| ![Expanded Lyrics Stage](./assets/showcase/exp/stage-lyrics.png) | ![Obsidian Stage](./assets/showcase/exp/stage-obsidian.png) |
 
 ---
 
 ## Playback Console & Trays
 
-> 全局常駐底部控制塢及其下轄懸浮互動元件：快捷待播佇列托盤、音樂廣場分享與聲學規格／音量彈層。
+> 全局常駐底部控制塢及其下轄懸浮互動元件：快捷待播佇列托盤、音樂廣場分享與規格／音量彈層。
 
 | Quick Queue Tray · 快捷佇列托盤 | Share to Music Moments · 分享至音樂廣場 | SPEC & Volume / Bypass · 規格與音量彈層 |
 | :---: | :---: | :---: |
-| ![Queue Tray](./assets/showcase/console/tray-queue.webp) | ![Moments Tray](./assets/showcase/console/tray-moments.webp) | ![Spec & Volume](./assets/showcase/console/tray-spec-vol.webp) |
+| ![Queue Tray](./assets/showcase/console/tray-queue.png) | ![Moments Tray](./assets/showcase/console/tray-moments.png) | ![Spec & Volume](./assets/showcase/console/tray-spec-vol.png) |
