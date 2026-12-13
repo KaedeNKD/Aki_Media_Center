@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <style>
+    .flow-front {
+      stroke-dasharray: 185 1310;
+      animation: flowFront 4.2s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+    }
+    .flow-back {
+      stroke-dasharray: 160 1360;
+      animation: flowBack 5.6s linear infinite;
+    }
+    @keyframes flowFront {
+      0%   { stroke-dashoffset: 1495; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes flowBack {
+      0%   { stroke-dashoffset: 1520; }
+      100% { stroke-dashoffset: 0; }
+    }
+  </style>
+  <defs>
+    <path id="akiBackPath" d="M 312 96 L 438 398 Q 452 432 414 432 L 392 432 Q 364 432 351 398 L 265 186 Q 256 164 247 186 L 161 398 Q 148 432 120 432 L 84 432 Q 62 432 68 422" />
+    <path id="akiFrontPath" d="M 68 422 L 204 86 C 224 42 288 42 308 86 C 344 158 354 228 308 278 C 266 320 174 294 118 346 C 92 370 76 396 68 422" />
+
+    <linearGradient id="akiGlassOuterBack" x1="110" y1="110" x2="450" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c97a63" />
+      <stop offset="50%" stop-color="#7c5ce6" />
+      <stop offset="100%" stop-color="#1ca7cf" />
+    </linearGradient>
+    <linearGradient id="akiGlassCoreBack" x1="120" y1="120" x2="450" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fbc494" />
+      <stop offset="48%" stop-color="#b497ff" />
+      <stop offset="100%" stop-color="#7be8ff" />
+    </linearGradient>
+
+    <linearGradient id="akiGlassOuterFront" x1="65" y1="65" x2="365" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f2b87d" />
+      <stop offset="48%" stop-color="#d96b67" />
+      <stop offset="100%" stop-color="#9e3e5e" />
+    </linearGradient>
+    <linearGradient id="akiGlassCoreFront" x1="70" y1="62" x2="360" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fff0cf" />
+      <stop offset="40%" stop-color="#fbbe8a" />
+      <stop offset="76%" stop-color="#ee897a" />
+      <stop offset="100%" stop-color="#db6476" />
+    </linearGradient>
+
+    <linearGradient id="akiSpecularFront" x1="80" y1="60" x2="340" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
+      <stop offset="45%" stop-color="#fff4db" stop-opacity="0.58" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.18" />
+    </linearGradient>
+    <linearGradient id="akiSpecularBack" x1="140" y1="120" x2="440" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55" />
+      <stop offset="55%" stop-color="#d8f7ff" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.88" />
+    </linearGradient>
+
+    <linearGradient id="akiBeamFront" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.98" />
+      <stop offset="50%" stop-color="#ffe5b8" stop-opacity="0.90" />
+      <stop offset="100%" stop-color="#5ce1ff" stop-opacity="0.85" />
+    </linearGradient>
+    <linearGradient id="akiBeamBack" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7be8ff" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#ffe0b5" stop-opacity="0.82" />
+    </linearGradient>
+
+    <filter id="glassBloom" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="14" />
+    </filter>
+    <filter id="softSpecular" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="1.4" />
+    </filter>
+    <filter id="overlapShadow" x="-22%" y="-22%" width="144%" height="144%">
+      <feDropShadow dx="3" dy="8" stdDeviation="9" flood-color="#090c1e" flood-opacity="0.38" />
+    </filter>
+    <filter id="beamGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10" result="outerHalo" />
+      <feGaussianBlur stdDeviation="3.5" result="softCore" />
+      <feMerge>
+        <feMergeNode in="outerHalo" />
+        <feMergeNode in="softCore" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <use href="#akiBackPath" stroke="url(#akiGlassCoreBack)" stroke-width="36" opacity="0.32" filter="url(#glassBloom)" />
+    <use href="#akiBackPath" stroke="url(#akiGlassOuterBack)" stroke-width="30" />
+    <use href="#akiBackPath" stroke="url(#akiGlassCoreBack)" stroke-width="21" opacity="0.95" />
+    <use href="#akiBackPath" stroke="url(#akiSpecularBack)" stroke-width="4.2" transform="translate(-2.5, -3.5)" filter="url(#softSpecular)" />
+    <use class="flow-back" href="#akiBackPath" stroke="url(#akiBeamBack)" stroke-width="9" filter="url(#beamGlow)" />
+  </g>
+
+  <g stroke-linecap="round" stroke-linejoin="round" filter="url(#overlapShadow)">
+    <use href="#akiFrontPath" stroke="url(#akiGlassCoreFront)" stroke-width="36" opacity="0.32" filter="url(#glassBloom)" />
+    <use href="#akiFrontPath" stroke="url(#akiGlassOuterFront)" stroke-width="31" />
+    <use href="#akiFrontPath" stroke="url(#akiGlassCoreFront)" stroke-width="22" opacity="0.96" />
+    <use href="#akiFrontPath" stroke="url(#akiSpecularFront)" stroke-width="4.6" transform="translate(-3, -4)" filter="url(#softSpecular)" />
+    <use class="flow-front" href="#akiFrontPath" stroke="url(#akiBeamFront)" stroke-width="10" filter="url(#beamGlow)" />
+  </g>
+</svg>
